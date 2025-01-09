@@ -43,7 +43,7 @@ For example:
 
 ## Filter command
 
-By default Pianobar the select command will display all "station" types.
+By default the select command will display all "station" types.
 The filter command can be used to limit the list to a particular type.  
 
 The default key binding for the filter command is 'f'.
